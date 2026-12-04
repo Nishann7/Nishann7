@@ -21,10 +21,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="260.2932416049652" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="260.2932416049652" y="0" width="165.01311365966478" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="425.30635526463" y="0" width="18.860798961178066" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="444.1671542258081" y="0" width="15.832845774191952" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="257.6053688180904" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="257.6053688180904" y="0" width="163.38490748236595" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="420.99027630045634" y="0" width="21.23751638162934" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="442.22779268208564" y="0" width="17.772207317914333" height="8" fill="#f1e05a"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
